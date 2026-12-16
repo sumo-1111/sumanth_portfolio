@@ -1,0 +1,219 @@
+{
+  "main": {
+    "name": "Sumanth Madduluri",
+    "shortDesc": "Data Engineer with 1.5+ years of hands-on experience designing, building, and optimizing scalable ETL pipelines, lakehouse architectures, and relational databases using Databricks, PySpark, AWS, and SQL.",
+    "titles": [
+      "Data Engineering",
+      "Databricks & Lakehouse",
+      "PySpark & Spark SQL",
+      "AWS & MySQL"
+    ],
+    "heroImage": "/sumanth-avatar.jpg",
+    "techStackImages": [
+      "https://img.icons8.com/color/144/000000/databricks.png",
+      "https://img.icons8.com/color/144/000000/apache-spark.png",
+      "https://img.icons8.com/color/144/000000/amazon-web-services.png",
+      "https://img.icons8.com/color/144/000000/python.png"
+    ]
+  },
+  "about": {
+    "aboutImage": "/sumanth-avatar.jpg",
+    "aboutImageCaption": "< Building Scalable Lakehouses 🚀 />",
+    "title": "Data Engineer | Databricks | PySpark | AWS | SQL",
+    "about": "Detail-oriented Data Engineer with 1.5+ years of hands-on experience in designing, building, and optimizing scalable ETL pipelines, lakehouse architectures, and relational databases. Strong expertise in Databricks (Unity Catalog, Lakeflow, Liquid Clustering, SQL Dashboards), PySpark, Python, MySQL, and AWS (EC2, Graviton instances). Proven ability to migrate transactional data into Medallion Architecture layers, automate data quality and anomaly detection workflows, and build end-to-end web applications. M.Sc. Computer Science graduate with solid analytical and problem-solving foundations.",
+    "callUrl": "",
+    "resumeUrl": "",
+    "liveProjectUrl": "https://snaponwheels.in/",
+    "liveProjectLabel": "Snap on Wheels (Live)",
+    "location": "Ongole, Prakasam Dist., Andhra Pradesh – 523001",
+    "phone": "+91 8885106002",
+    "email": "sumanthmadduluri@gmail.com"
+  },
+  "socials": [
+    {
+      "name": "LinkedIn",
+      "icon": "FaLinkedin",
+      "link": "https://www.linkedin.com/in/sumanth-madduluri-a30b8b24b/"
+    },
+    {
+      "name": "Snap on Wheels",
+      "icon": "FaGlobe",
+      "link": "https://snaponwheels.in/"
+    },
+    {
+      "name": "Email",
+      "icon": "FaEnvelope",
+      "link": "mailto:sumanthmadduluri@gmail.com"
+    },
+    {
+      "name": "Mobile",
+      "icon": "FaPhoneAlt",
+      "link": "tel:+918885106002"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Databricks",
+      "image": "https://img.icons8.com/color/144/000000/databricks.png",
+      "category": "Databricks & Lakehouse"
+    },
+    {
+      "name": "PySpark",
+      "image": "https://img.icons8.com/color/144/000000/apache-spark.png",
+      "category": "Databricks & Lakehouse"
+    },
+    {
+      "name": "Unity Catalog",
+      "image": "https://img.icons8.com/color/144/000000/databricks.png",
+      "category": "Databricks & Lakehouse"
+    },
+    {
+      "name": "Lakeflow",
+      "image": "https://img.icons8.com/color/144/000000/workflow.png",
+      "category": "Databricks & Lakehouse"
+    },
+    {
+      "name": "Delta Lake & Liquid Clustering",
+      "image": "https://img.icons8.com/color/144/000000/database.png",
+      "category": "Databricks & Lakehouse"
+    },
+    {
+      "name": "Medallion Architecture",
+      "image": "https://img.icons8.com/color/144/000000/layers.png",
+      "category": "Databricks & Lakehouse"
+    },
+    {
+      "name": "Databricks SQL & AI/BI",
+      "image": "https://img.icons8.com/color/144/000000/combo-chart--v1.png",
+      "category": "Databricks & Lakehouse"
+    },
+    {
+      "name": "Python",
+      "image": "https://img.icons8.com/color/144/000000/python.png",
+      "category": "Programming & DB"
+    },
+    {
+      "name": "SQL & Spark SQL",
+      "image": "https://img.icons8.com/color/144/000000/sql.png",
+      "category": "Programming & DB"
+    },
+    {
+      "name": "MySQL",
+      "image": "https://img.icons8.com/color/144/000000/mysql-logo.png",
+      "category": "Programming & DB"
+    },
+    {
+      "name": "Pandas",
+      "image": "https://img.icons8.com/color/144/000000/pandas.png",
+      "category": "Programming & DB"
+    },
+    {
+      "name": "Schema & Query Tuning",
+      "image": "https://img.icons8.com/color/144/000000/data-configuration.png",
+      "category": "Programming & DB"
+    },
+    {
+      "name": "AWS EC2 & Graviton",
+      "image": "https://img.icons8.com/color/144/000000/amazon-web-services.png",
+      "category": "Cloud & Web"
+    },
+    {
+      "name": "AWS S3 & IAM",
+      "image": "https://img.icons8.com/color/144/000000/cloud-storage.png",
+      "category": "Cloud & Web"
+    },
+    {
+      "name": "Flask",
+      "image": "https://img.icons8.com/ios-filled/144/000000/flask.png",
+      "category": "Cloud & Web"
+    },
+    {
+      "name": "ETL/ELT & Anomaly Detection",
+      "image": "https://img.icons8.com/color/144/000000/data-in-both-directions.png",
+      "category": "Cloud & Web"
+    },
+    {
+      "name": "Git & GitHub",
+      "image": "https://img.icons8.com/color/144/000000/git.png",
+      "category": "Tools"
+    },
+    {
+      "name": "MS Excel",
+      "image": "https://img.icons8.com/color/144/000000/excel.png",
+      "category": "Tools"
+    },
+    {
+      "name": "MS Word",
+      "image": "https://img.icons8.com/color/144/000000/word.png",
+      "category": "Tools"
+    },
+    {
+      "name": "MS PowerPoint",
+      "image": "https://img.icons8.com/color/144/000000/powerpoint.png",
+      "category": "Tools"
+    }
+  ],
+  "educations": [
+    {
+      "institute": "Sri Geetanjali E.M. High School, Ongole",
+      "degree": "SSC",
+      "duration": "2018",
+      "desc": [
+        "Score: 9.8 GPA"
+      ]
+    },
+    {
+      "institute": "Sri Chaitanya Junior College",
+      "degree": "Intermediate",
+      "duration": "2020",
+      "desc": [
+        "Score: 9.7 GPA"
+      ]
+    },
+    {
+      "institute": "Harshini Degree College",
+      "degree": "B.Com (Computers)",
+      "duration": "2023",
+      "desc": [
+        "Percentage: 93%"
+      ]
+    },
+    {
+      "institute": "Andhrakesari University",
+      "degree": "M.Sc. (Computer Science)",
+      "duration": "2025",
+      "desc": [
+        "Score: 8.8 GPA",
+        "Built solid analytical, database, and software engineering foundations."
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "company": "Nipun IT",
+      "position": "Database Intern (MySQL)",
+      "duration": "July 2025 – December 2025 (6 Months)",
+      "desc": [
+        "Designed normalized relational database schemas, tables, primary/foreign key constraints, and views in MySQL to support application data storage.",
+        "Authored and optimized complex SQL queries involving multi-table joins, subqueries, CTEs, and stored procedures for reporting and backend data retrieval.",
+        "Improved query execution performance by analyzing execution plans and implementing targeted indexing strategies.",
+        "Assisted with routine data validation, cleansing, and structured export/import operations to maintain database integrity."
+      ]
+    },
+    {
+      "company": "Spino Technologies",
+      "position": "Data Engineer",
+      "duration": "January 2026 – Present",
+      "desc": [
+        "End-to-End ETL & Medallion Architecture: Architected and maintained production ETL pipelines in Databricks using PySpark and Spark SQL across Bronze, Silver, and Gold layers to transform raw operational datasets into analytics-ready Delta tables.",
+        "MySQL to Databricks Data Ingestion: Built automated batch and incremental data transfer workflows to extract and load transactional data from MySQL databases into Databricks, ensuring schema consistency and reliable data sync.",
+        "Databricks Lakeflow Orchestration: Designed, scheduled, and monitored multi-task production workflows using Databricks Lakeflow, configuring task dependencies, automated retries, and pipeline failure alerts.",
+        "Liquid Clustering & Performance Tuning: Implemented Delta Lake Liquid Clustering on high-volume tables to accelerate analytical queries, optimize data skipping, and remove manual partitioning and Z-ordering maintenance overhead.",
+        "Unity Catalog Governance: Managed data assets under Unity Catalog (UC) using three-level namespaces (catalog, schema, table), enforcing role-based access controls and tracking table-level data lineage.",
+        "Databricks Compute & AWS Graviton Optimization: Configured and tuned Databricks Job Clusters and All-Purpose Clusters running on AWS EC2 Graviton instances with autoscaling and auto-termination policies to improve compute price-performance.",
+        "Impression Anomaly Detection Automation: Developed an automated Python/PySpark validation script to analyze impression calculations, proactively identifying sudden spikes, drops, or calculation discrepancies before downstream reporting.",
+        "Databricks Dashboards & Reporting: Built interactive Databricks SQL / AI-BI Dashboards to visualize pipeline health, impression metrics, and business KPIs for internal stakeholders."
+      ]
+    }
+  ]
+}

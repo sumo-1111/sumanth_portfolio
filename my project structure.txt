@@ -1,0 +1,42 @@
+next-portfolio/
+│
+├── .next/                  # Next.js build output
+├── .vscode/                # VSCode configuration files
+├── app/                    # Main application directory
+│   ├── Footer.tsx          # Footer component
+│   ├── globals.css         # Global CSS styles
+│   ├── head.tsx            # Document head configurations
+│   ├── Header.tsx          # Header component
+│   ├── HomePage.tsx        # Home page component
+│   ├── layout.tsx          # Layout component for page structure
+│   ├── page.tsx            # Main page component
+│   ├── components/         # Reusable components
+│   │   ├── experiences/     # Components related to experiences
+│   │   │   ├── ExperienceCard.tsx  # Component for individual experience
+│   │   │   └── Experiences.tsx      # Container for experiences
+│   │   ├── projects/        # Components related to projects
+│   │   │   ├── ProjectCard.tsx  # Component for individual project
+│   │   │   └── Projects.tsx      # Container for projects
+│   │   ├── skills/          # Components related to skills
+│   │   │   ├── SkillCard.tsx  # Component for individual skill
+│   │   │   └── Skills.tsx      # Container for skills
+│   │   ├── About.tsx          # About Me section component
+│   │   ├── CallToAction.tsx   # Call to action component
+│   │   ├── Contact.tsx         # Contact information or form
+│   │   ├── Hero.tsx           # Hero section component
+│   │   ├── SectionWrapper.tsx  # Layout wrapper for sections
+│   │   └── Socials.tsx        # Social media links component
+│   └── api/                  # API routes
+│       └── mail.ts           # Email sending functionality
+├── node_modules/            # Node.js packages
+├── pages/                   # Page components (deprecated in app directory)
+├── public/                  # Public assets (images, fonts, etc.)
+├── types/                   # TypeScript types
+├── .env.local               # Local environment variables
+├── .eslintrc.json           # ESLint configuration
+├── .gitignore               # Git ignore file
+├── data.json                # Data file, possibly for static content
+├── firebase.ts              # Firebase configuration
+├── LICENSE.md               # License information
+└── next-env.d.ts            # TypeScript definitions for Next.js
+└── next.config.js           # Next.js configuration file

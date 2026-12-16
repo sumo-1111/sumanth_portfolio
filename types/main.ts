@@ -1,0 +1,58 @@
+type skill = {
+    name: string;
+    image: string;
+    category: string;
+};
+
+type experience = {
+    company: string;
+    position: string;
+    duration: string;
+    desc: string[];
+};
+
+type education = {
+    institute: string;
+    degree: string;
+    duration: string;
+    desc?: string[];
+};
+
+type main = {
+    name: string;
+    titles: string[];
+    heroImage: string;
+    shortDesc: string;
+    techStackImages: string[];
+};
+
+type about = {
+    aboutImage: string;
+    aboutImageCaption: string;
+    title: string;
+    about: string;
+    resumeUrl: string;
+    callUrl: string;
+    liveProjectUrl?: string;
+    liveProjectLabel?: string;
+    location?: string;
+    phone?: string;
+    email?: string;
+};
+
+type social = {
+    name: string;
+    icon: string;
+    link: string;
+};
+
+type data = {
+    main: main;
+    about: about;
+    skills: skill[];
+    experiences: experience[];
+    educations: education[];
+    socials: social[];
+};
+
+export type { data, main, about, skill, experience, education, social };
